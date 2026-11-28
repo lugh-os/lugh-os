@@ -1,5 +1,6 @@
 # shellcheck shell=bash
 # SPDX-License-Identifier: GPL-3.0-or-later
+# shellcheck disable=SC2154,SC2034
 # Sourced by build-shell.sh and build-greeter.sh (after $root is set): the
 # trixie Qt toolchain image `make hello` uses (tests/toolchain/Containerfile).
 # Sets engine, image (built on first use) and owner (who /src/out is chowned

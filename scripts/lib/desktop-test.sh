@@ -3,7 +3,7 @@
 # Helpers for scripts/test-desktop.sh (sourced; expects ROOT, SHOTS, LOGS,
 # SERIAL, QMP, AGENT, VNC, keep and qemu_pid to be set by the caller).
 # Guest commands are single-quoted on purpose: they expand in the guest.
-# shellcheck disable=SC2016,SC2154
+# shellcheck disable=SC2016,SC2154,SC2034
 
 log()  { printf 'test-desktop: %s\n' "$*" >&2; }
 die()  { printf 'test-desktop: error: %s\n' "$*" >&2; exit 2; }
